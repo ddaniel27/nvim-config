@@ -39,7 +39,7 @@ vim.api.nvim_create_autocmd('FileType', {
 })
 
 -- colorscheme configs
-vim.cmd('colorscheme mfd')
+vim.cmd('colorscheme mfd-lumon')
 vim.cmd('syntax enable')
 
 -- config clear background

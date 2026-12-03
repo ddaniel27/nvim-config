@@ -1,7 +1,7 @@
-vim.api.nvim_create_autocmd('FileType', {
-  once = true,
-  pattern = 'tex',
-  callback = function()
+-- vim.api.nvim_create_autocmd('FileType', {
+--   once = true,
+--   pattern = 'tex',
+--   callback = function()
     vim.pack.add({
       { src = 'https://github.com/lervag/vimtex' },
     })
@@ -17,5 +17,5 @@ vim.api.nvim_create_autocmd('FileType', {
         '-synctex=1',
       }
     }
-  end
-})
+--   end
+-- })
